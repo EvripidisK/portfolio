@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evripidis K., onze applis web à essayer</title>
+<meta name="description" content="Onze applis web en ligne : Linux, réseau, assembleur, Rust, SQL, langues. Un aperçu de chacune et un bouton pour la tester.">
+<meta name="theme-color" content="#17604e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Evripidis K., onze applis web à essayer">
+<meta property="og:description" content="Onze applis web en ligne : Linux, réseau, assembleur, Rust, SQL, langues. Un aperçu de chacune et un bouton pour la tester.">
+<meta property="og:image" content="https://evripidis-k.vercel.app/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="police/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="tete">
+    <h1>Evripidis K., onze applis web à essayer</h1>
+    <p>Sans compte ni installation.</p>
+  </header>
+  <main class="mur">
+    <details name="appli" id="meridiens" open>
+      <summary><h2 class="nom">Méridiens</h2><span class="sujet">Portail</span><img class="mini" src="vues/meridiens-mini.avif" width="240" height="150" alt="" loading="lazy"></summary>
+      <div class="fiche">
+        <div class="cadre">
+          <div class="vues" tabindex="0" role="group" aria-label="Aperçus de Méridiens">
+          <img class="vue" src="vues/meridiens-a.avif" width="1600" height="1000" alt="La bibliothèque : six livres de langue sur une étagère verte, un piano en dessous">
+          <img class="vue" src="vues/meridiens-b.avif" width="1600" height="1000" alt="Le mur d’informatique : un vieil ordinateur entouré de cartouches" loading=lazy>
+          <img class="vue tel" src="vues/meridiens-tel.avif" width="585" height="1266" alt="Méridiens sur un téléphone" loading=lazy>
+          </div>
+          <button class="suivante" type="button">Vue suivante</button>
+        </div>
+        <div class="texte">
+          <div>
+            <p class="phrase">Une bibliothèque en 3D qui ouvre les autres applis : un livre par langue, un piano qui se joue, un vieil ordinateur à cartouches.</p>
+            <a class="tester" href="https://meridiens-phi.vercel.app/" target="_blank" rel="noopener">Tester Méridiens</a>
+          </div>
+          <dl>
+            <div><dt>À essayer</dt><dd>Jouer quelques notes au piano, puis passer au mur d’informatique avec le bouton en haut à gauche.</dd></div>
+            <div><dt>Sous le capot</dt><dd>Three.js pour la 3D, Web Audio pour le son. S’ouvre aussi hors ligne.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </details>
+    <details name="appli" id="linux">
+      <summary><h2 class="nom">Linux &amp; sécurité</h2><span class="sujet">Linux et CTF</span><img class="mini" src="vues/linux-mini.avif" width="240" height="150" alt="" loading="lazy"></summary>
+      <div class="fiche">
+        <div class="cadre">
+          <div class="vues" tabindex="0" role="group" aria-label="Aperçus de Linux &amp; sécurité">
+          <img class="vue" src="vues/linux-a.avif" width="1600" height="1000" alt="Le sommaire : huit chapitres présentés comme des dossiers dans un terminal" loading=lazy>
+          <img class="vue" src="vues/linux-b.avif" width="1600" height="1000" alt="La notion chmod, avec son calculateur de droits" loading=lazy>
+          <img class="vue tel" src="vues/linux-tel.avif" width="585" height="1266" alt="Linux &amp; sécurité sur un téléphone" loading=lazy>
+          </div>
+          <button class="suivante" type="button">Vue suivante</button>
+        </div>
+        <div class="texte">
+          <div>
+            <p class="phrase">51 notions de Linux, de sécurité et de méthode CTF, rangées dans l’arborescence d’une vraie machine.</p>
+            <a class="tester" href="https://arbre-linux.vercel.app/" target="_blank" rel="noopener">Tester Linux &amp; sécurité</a>
+          </div>
+          <dl>
+            <div><dt>À essayer</dt><dd>Appuyer sur la touche 3 : le calculateur chmod s’ouvre, les droits se cochent case par case.</dd></div>
+            <div><dt>Sous le capot</dt><dd>Une seule page, assemblée par un script Python à partir de fichiers texte. Se pilote au clavier.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </details>
+    <details name="appli" id="passerelle">
+      <summary><h2 class="nom">Passerelle</h2><span class="sujet">Réseau</span><img class="mini" src="vues/passerelle-mini.avif" width="240" height="150" alt="" loading="lazy"></summary>
+      <div class="fiche">
+        <div class="cadre">
+          <div class="vues" tabindex="0" role="group" aria-label="Aperçus de Passerelle">
+          <img class="vue" src="vues/passerelle-a.avif" width="1600" height="1000" alt="La baie : les chapitres en haut, les ateliers en bas, reliés par des câbles" loading=lazy>
+          <img class="vue" src="vues/passerelle-b.avif" width="1600" height="1000" alt="Une question de l’atelier Voisin ou passerelle" loading=lazy>
+          <img class="vue tel" src="vues/passerelle-tel.avif" width="585" height="1266" alt="Passerelle sur un téléphone" loading=lazy>
+          </div>
+          <button class="suivante" type="button">Vue suivante</button>
+        </div>
+        <div class="texte">
+          <div>
+            <p class="phrase">48 chapitres de réseau et 24 ateliers, câblés entre eux comme dans une baie de brassage.</p>
+            <a class="tester" href="https://passerelle-reviser-le-reseau.vercel.app/" target="_blank" rel="noopener">Tester Passerelle</a>
+          </div>
+          <dl>
+            <div><dt>À essayer</dt><dd>Commencer l’atelier « Voisin ou passerelle ? ». Il prend cinq minutes.</dd></div>
+            <div><dt>Sous le capot</dt><dd>JavaScript sans framework ni compilation, un terminal Linux simulé, des tests automatisés avec Node.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </details>
+    <details name="appli" id="asm">
+      <summary><h2 class="nom">Reverse Academy</h2><span class="sujet">Assembleur</span><img class="mini" src="vues/asm-mini.avif" width="240" height="150" alt="" loading="lazy"></summary>
+      <div class="fiche">
+        <div class="cadre">
+          <div class="vues" tabindex="0" role="group" aria-label="Aperçus de Reverse Academy">
+          <img class="vue" src="vues/asm-a.avif" width="1600" height="1000" alt="Le plan de la campagne, en trois parties" loading=lazy>
+          <img class="vue" src="vues/asm-b.avif" width="1600" height="1000" alt="Le simulateur : le programme à gauche, les registres à droite" loading=lazy>
+          <img class="vue tel" src="vues/asm-tel.avif" width="585" height="1266" alt="Reverse Academy sur un téléphone" loading=lazy>
+          </div>
+          <button class="suivante" type="button">Vue suivante</button>
+        </div>
+        <div class="texte">
+          <div>
+            <p class="phrase">L’assembleur depuis zéro, puis le reverse engineering, jusqu’aux dossiers CTF sur des binaires.</p>
+            <a class="tester" href="https://asm-gamma.vercel.app/" target="_blank" rel="noopener">Tester Reverse Academy</a>
+          </div>
+          <dl>
+            <div><dt>À essayer</dt><dd>Dans le Simulateur, choisir « Hello en 64 bits » et avancer pas à pas.</dd></div>
+            <div><dt>Sous le capot</dt><dd>Un simulateur <span class="bloc">x86-64</span> et <span class="bloc">IA-32</span> écrit en JavaScript : registres, mémoire et pile. Marche hors ligne.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </details>
+    <details name="appli" id="vim">
+      <summary><h2 class="nom">Vim Dojo</h2><span class="sujet">Éditeur Vim</span><img class="mini" src="vues/vim-mini.avif" width="240" height="150" alt="" loading="lazy"></summary>
+      <div class="fiche">
+        <div class="cadre">
+          <div class="vues" tabindex="0" role="group" aria-label="Aperçus de Vim Dojo">
+          <img class="vue" src="vues/vim-a.avif" width="1600" height="1000" alt="Le terminal d’entraînement sur le premier défi" loading=lazy>
+          <img class="vue" src="vues/vim-b.avif" width="1600" height="1000" alt="La campagne, rangée comme un système de fichiers" loading=lazy>
+          <img class="vue tel" src="vues/vim-tel.avif" width="585" height="1266" alt="Vim Dojo sur un téléphone" loading=lazy>
+          </div>
+          <button class="suivante" type="button">Vue suivante</button>
+        </div>
+        <div class="texte">
+          <div>
+            <p class="phrase">Apprendre Vi et Vim par le geste : un éditeur simulé, des défis courts, et le compte de vos frappes.</p>
+            <a class="tester" href="https://vim-seven.vercel.app/" target="_blank" rel="noopener">Tester Vim Dojo</a>
+          </div>
+          <dl>
+            <div><dt>À essayer</dt><dd>Passer la démonstration et réussir le premier défi : sortir du mode insertion.</dd></div>
+            <div><dt>Sous le capot</dt><dd>Un seul fichier HTML de 530 Ko, sans aucune dépendance. L’éditeur Vi est simulé en JavaScript.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </details>
+    <details name="appli" id="rust">
+      <summary><h2 class="nom">Rust Dojo</h2><span class="sujet">Langage Rust</span><img class="mini" src="vues/rust-mini.avif" width="240" height="150" alt="" loading="lazy"></summary>
+      <div class="fiche">
+        <div class="cadre">
+          <div class="vues" tabindex="0" role="group" aria-label="Aperçus de Rust Dojo">
+          <img class="vue" src="vues/rust-a.avif" width="1600" height="1000" alt="L’accueil : un crabe terracotta à côté d’une pile de serveurs" loading=lazy>
+          <img class="vue" src="vues/rust-b.avif" width="1600" height="1000" alt="L’atelier : l’explication à gauche, le code Rust à droite" loading=lazy>
+          </div>
+          <button class="suivante" type="button">Vue suivante</button>
+        </div>
+        <div class="texte">
+          <div>
+            <p class="phrase">65 missions pour apprendre Rust, jusqu’à une machine virtuelle, un émulateur <span class="bloc">CHIP-8</span> et un mini-shell.</p>
+            <a class="tester" href="https://rust-dojo.vercel.app/" target="_blank" rel="noopener">Tester Rust Dojo</a>
+          </div>
+          <dl>
+            <div><dt>À essayer</dt><dd>Ouvrir la première mission et lire « Comment ça marche ? » avant le code.</dd></div>
+            <div><dt>Sous le capot</dt><dd>Le code s’écrit dans la page et part en projet Cargo à compiler sur son poste : le site n’exécute rien.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </details>
+    <details name="appli" id="sql">
+      <summary><h2 class="nom">SQL Dojo</h2><span class="sujet">Bases de données</span><img class="mini" src="vues/sql-mini.avif" width="240" height="150" alt="" loading="lazy"></summary>
+      <div class="fiche">
+        <div class="cadre">
+          <div class="vues" tabindex="0" role="group" aria-label="Aperçus de SQL Dojo">
+          <img class="vue" src="vues/sql-a.avif" width="1600" height="1000" alt="Le Labo : une requête avec jointures et son résultat" loading=lazy>
+          <img class="vue" src="vues/sql-b.avif" width="1600" height="1000" alt="Le parcours : 21 modules reliés comme un schéma de base" loading=lazy>
+          <img class="vue tel" src="vues/sql-tel.avif" width="585" height="1266" alt="SQL Dojo sur un téléphone" loading=lazy>
+          </div>
+          <button class="suivante" type="button">Vue suivante</button>
+        </div>
+        <div class="texte">
+          <div>
+            <p class="phrase">Une vraie base SQLite dans le navigateur, et 21 modules pour s’en servir, des filtres à l’injection SQL.</p>
+            <a class="tester" href="https://sql-dojo-eight.vercel.app/" target="_blank" rel="noopener">Tester SQL Dojo</a>
+          </div>
+          <dl>
+            <div><dt>À essayer</dt><dd>Ouvrir le Labo et lancer n’importe quelle requête sur les données fournies.</dd></div>
+            <div><dt>Sous le capot</dt><dd>SQLite compilé en WebAssembly, dans un Web Worker. Éditeur CodeMirror, politique CSP stricte.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </details>
+    <details name="appli" id="italien">
+      <summary><h2 class="nom">Accademia Italiana</h2><span class="sujet">Italien</span><img class="mini" src="vues/italien-mini.avif" width="240" height="150" alt="" loading="lazy"></summary>
+      <div class="fiche">
+        <div class="cadre">
+          <div class="vues" tabindex="0" role="group" aria-label="Aperçus de Accademia Italiana">
+          <img class="vue" src="vues/italien-a.avif" width="1600" height="1000" alt="L’étape de Palerme, avec son affiche de voyage" loading=lazy>
+          <img class="vue" src="vues/italien-b.avif" width="1600" height="1000" alt="La carte d’Italie et ses six villes" loading=lazy>
+          <img class="vue tel" src="vues/italien-tel.avif" width="585" height="1266" alt="Accademia Italiana sur un téléphone" loading=lazy>
+          </div>
+          <button class="suivante" type="button">Vue suivante</button>
+        </div>
+        <div class="texte">
+          <div>
+            <p class="phrase">L’italien de Palerme à Venise : six villes, du niveau A1 au B1+, avec cours, jeux et révisions.</p>
+            <a class="tester" href="https://accademia-italiana.vercel.app/" target="_blank" rel="noopener">Tester Accademia Italiana</a>
+          </div>
+          <dl>
+            <div><dt>À essayer</dt><dd>Écouter le mot du jour, puis ouvrir la carte du voyage.</dd></div>
+            <div><dt>Sous le capot</dt><dd>Un seul fichier HTML, images comprises. Prononciation par la synthèse vocale du navigateur.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </details>
+    <details name="appli" id="japonais">
+      <summary><h2 class="nom">Carnet de japonais</h2><span class="sujet">Japonais</span><img class="mini" src="vues/japonais-mini.avif" width="240" height="150" alt="" loading="lazy"></summary>
+      <div class="fiche">
+        <div class="cadre">
+          <div class="vues" tabindex="0" role="group" aria-label="Aperçus de Carnet de japonais">
+          <img class="vue" src="vues/japonais-a.avif" width="1600" height="1000" alt="La carte du Japon et ses douze escales" loading=lazy>
+          <img class="vue" src="vues/japonais-b.avif" width="1600" height="1000" alt="Naha, première ville, avec ses quartiers à ouvrir" loading=lazy>
+          <img class="vue tel" src="vues/japonais-tel.avif" width="585" height="1266" alt="Carnet de japonais sur un téléphone" loading=lazy>
+          </div>
+          <button class="suivante" type="button">Vue suivante</button>
+        </div>
+        <div class="texte">
+          <div>
+            <p class="phrase">Le japonais d’escale en escale, d’Okinawa à Hokkaido : douze villes, des premiers kana aux kanji du N5.</p>
+            <a class="tester" href="https://learnjap-zeta.vercel.app/" target="_blank" rel="noopener">Tester Carnet de japonais</a>
+          </div>
+          <dl>
+            <div><dt>À essayer</dt><dd>Entrer dans Naha et lire son premier panneau en hiragana.</dd></div>
+            <div><dt>Sous le capot</dt><dd>Révisions espacées par boîtes de Leitner. Page allégée de 22,7 à 1,3 Mo, médias chargés à part.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </details>
+    <details name="appli" id="russe">
+      <summary><h2 class="nom">Russian Academy</h2><span class="sujet">Russe</span><img class="mini" src="vues/russe-mini.avif" width="240" height="150" alt="" loading="lazy"></summary>
+      <div class="fiche">
+        <div class="cadre">
+          <div class="vues" tabindex="0" role="group" aria-label="Aperçus de Russian Academy">
+          <img class="vue" src="vues/russe-a.avif" width="1600" height="1000" alt="La carte de Russie et la ligne du Transsibérien" loading=lazy>
+          <img class="vue" src="vues/russe-b.avif" width="1600" height="1000" alt="Le quartier Arbat à Moscou, une leçon par lieu" loading=lazy>
+          <img class="vue tel" src="vues/russe-tel.avif" width="585" height="1266" alt="Russian Academy sur un téléphone" loading=lazy>
+          </div>
+          <button class="suivante" type="button">Vue suivante</button>
+        </div>
+        <div class="texte">
+          <div>
+            <p class="phrase">Le russe en 22 stations, de Moscou à Vladivostok, dans un décor d’affiches imprimées.</p>
+            <a class="tester" href="https://russian-academy.vercel.app/" target="_blank" rel="noopener">Tester Russian Academy</a>
+          </div>
+          <dl>
+            <div><dt>À essayer</dt><dd>Ouvrir le plan du quartier Arbat et choisir une leçon sur la carte.</dd></div>
+            <div><dt>Sous le capot</dt><dd>Répétition espacée dérivée de <span class="bloc">SM-2</span>. Carte tracée à partir des données Natural Earth.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </details>
+    <details name="appli" id="trajectoire">
+      <summary><h2 class="nom">Trajectoire</h2><span class="sujet">Code de la route</span><img class="mini" src="vues/trajectoire-mini.avif" width="240" height="150" alt="" loading="lazy"></summary>
+      <div class="fiche">
+        <div class="cadre">
+          <div class="vues" tabindex="0" role="group" aria-label="Aperçus de Trajectoire">
+          <img class="vue" src="vues/trajectoire-a.avif" width="1600" height="1000" alt="L’accueil : test de niveau, score estimé et dix thèmes" loading=lazy>
+          <img class="vue" src="vues/trajectoire-b.avif" width="1600" height="1000" alt="Les 150 panneaux, classés par famille" loading=lazy>
+          <img class="vue tel" src="vues/trajectoire-tel.avif" width="585" height="1266" alt="Trajectoire sur un téléphone" loading=lazy>
+          </div>
+          <button class="suivante" type="button">Vue suivante</button>
+        </div>
+        <div class="texte">
+          <div>
+            <p class="phrase">Le code de la route : 426 questions expliquées, 150 panneaux et des examens blancs.</p>
+            <a class="tester" href="https://trajectoire-one.vercel.app/" target="_blank" rel="noopener">Tester Trajectoire</a>
+          </div>
+          <dl>
+            <div><dt>À essayer</dt><dd>Faire le test de niveau : 20 questions, sans chrono, chaque réponse expliquée.</dd></div>
+            <div><dt>Sous le capot</dt><dd>S’installe sur l’écran d’accueil et marche hors ligne. En-têtes de sécurité CSP et HSTS.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </details>
+  </main>
+<script src="mur.js"></script>
+</body>
+</html>

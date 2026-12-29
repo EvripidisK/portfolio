@@ -1,0 +1,130 @@
+/* Hallmark · shape: rayonnage (onze dos, un seul ouvert) · genre: editorial · theme: custom · job: try · idea: "La page prend la couleur de l’appli qu’on ouvre" · vibe: "un mur de couleurs, onze applis d’un coup"
+ * paper: la couleur de l’appli ouverte · accent: son encre · display: Archivo · body: Archivo · hero: le mur entier, première appli ouverte · nav: les onze dos · footer: aucun · imagery: screenshots 32 (applis réelles) · signature: les dos de couleur qui s’ouvrent en rideau
+ * axes: dark/grotesk-heavy/neutral · posture: drenched · contrast: pass · fold: pass · v2.0.0 */
+@font-face { font-family: "Archivo"; src: url("police/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+:root {
+  --police: "Archivo", system-ui, sans-serif;
+  --e1: 4px; --e2: 8px; --e3: 12px; --e4: 16px; --e5: 24px; --e6: 32px; --e7: 48px;
+  --t-petit: 0.9375rem; --t-corps: 1rem; --t-phrase: clamp(1.125rem, 0.6vw + 0.7rem, 1.5rem);
+  --t-dos: clamp(1.625rem, 1.1vw + 1rem, 2.25rem); --t-nom: clamp(2.25rem, 3.2vw + 0.35rem, 4.5rem); --t-page: clamp(1.625rem, 1.1vw + 0.9rem, 2.25rem);
+  --dos: clamp(46px, 4.1vw, 84px); --rayon: 6px;
+  --detente: cubic-bezier(0.16, 1, 0.3, 1);
+}
+/*COULEURS*/
+:root { --meridiens-fond: #17604e; --meridiens-encre: #fbe3a6; --linux-fond: #0c0e13; --linux-encre: #6fe39a; --passerelle-fond: #86aefb; --passerelle-encre: #111a2c; --asm-fond: #dcf275; --asm-encre: #151d10; --vim-fond: #2a3719; --vim-encre: #c3f06a; --rust-fond: #d67a63; --rust-encre: #240f0a; --sql-fond: #9bd8f0; --sql-encre: #0a2033; --italien-fond: #f7a6c5; --italien-encre: #331020; --japonais-fond: #ecd9a8; --japonais-encre: #4a1710; --russe-fond: #b3231b; --russe-encre: #ffeede; --trajectoire-fond: #1f4fd8; --trajectoire-encre: #ffffff; }
+body { --fond: var(--meridiens-fond); --encre: var(--meridiens-encre); }
+#meridiens { --fond: var(--meridiens-fond); --encre: var(--meridiens-encre); view-transition-name: meridiens; }
+body:has(#meridiens[open]) { --fond: var(--meridiens-fond); --encre: var(--meridiens-encre); }
+::view-transition-group(meridiens) { background: var(--meridiens-fond); }
+#linux { --fond: var(--linux-fond); --encre: var(--linux-encre); view-transition-name: linux; }
+body:has(#linux[open]) { --fond: var(--linux-fond); --encre: var(--linux-encre); }
+::view-transition-group(linux) { background: var(--linux-fond); }
+#passerelle { --fond: var(--passerelle-fond); --encre: var(--passerelle-encre); view-transition-name: passerelle; }
+body:has(#passerelle[open]) { --fond: var(--passerelle-fond); --encre: var(--passerelle-encre); }
+::view-transition-group(passerelle) { background: var(--passerelle-fond); }
+#asm { --fond: var(--asm-fond); --encre: var(--asm-encre); view-transition-name: asm; }
+body:has(#asm[open]) { --fond: var(--asm-fond); --encre: var(--asm-encre); }
+::view-transition-group(asm) { background: var(--asm-fond); }
+#vim { --fond: var(--vim-fond); --encre: var(--vim-encre); view-transition-name: vim; }
+body:has(#vim[open]) { --fond: var(--vim-fond); --encre: var(--vim-encre); }
+::view-transition-group(vim) { background: var(--vim-fond); }
+#rust { --fond: var(--rust-fond); --encre: var(--rust-encre); view-transition-name: rust; }
+body:has(#rust[open]) { --fond: var(--rust-fond); --encre: var(--rust-encre); }
+::view-transition-group(rust) { background: var(--rust-fond); }
+#sql { --fond: var(--sql-fond); --encre: var(--sql-encre); view-transition-name: sql; }
+body:has(#sql[open]) { --fond: var(--sql-fond); --encre: var(--sql-encre); }
+::view-transition-group(sql) { background: var(--sql-fond); }
+#italien { --fond: var(--italien-fond); --encre: var(--italien-encre); view-transition-name: italien; }
+body:has(#italien[open]) { --fond: var(--italien-fond); --encre: var(--italien-encre); }
+::view-transition-group(italien) { background: var(--italien-fond); }
+#japonais { --fond: var(--japonais-fond); --encre: var(--japonais-encre); view-transition-name: japonais; }
+body:has(#japonais[open]) { --fond: var(--japonais-fond); --encre: var(--japonais-encre); }
+::view-transition-group(japonais) { background: var(--japonais-fond); }
+#russe { --fond: var(--russe-fond); --encre: var(--russe-encre); view-transition-name: russe; }
+body:has(#russe[open]) { --fond: var(--russe-fond); --encre: var(--russe-encre); }
+::view-transition-group(russe) { background: var(--russe-fond); }
+#trajectoire { --fond: var(--trajectoire-fond); --encre: var(--trajectoire-encre); view-transition-name: trajectoire; }
+body:has(#trajectoire[open]) { --fond: var(--trajectoire-fond); --encre: var(--trajectoire-encre); }
+::view-transition-group(trajectoire) { background: var(--trajectoire-fond); }
+/*FIN COULEURS*/
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { margin: 0; min-height: 100dvh; background: var(--fond); color: var(--encre); font: 400 var(--t-corps)/1.5 var(--police); font-synthesis: none; -webkit-font-smoothing: antialiased; }
+h1, h2, p, dl, dd { margin: 0; }
+p, dd { text-wrap: pretty; }
+img { display: block; }
+:focus-visible { outline: 3px solid var(--encre); outline-offset: 3px; }
+
+.tete { display: flex; align-items: baseline; justify-content: space-between; gap: var(--e6); padding: var(--e5) var(--e6); }
+.tete h1 { font-size: var(--t-page); font-weight: 750; font-stretch: 100%; line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance; }
+
+details { background: var(--fond); color: var(--encre); min-width: 0; }
+summary { list-style: none; cursor: pointer; }
+summary::-webkit-details-marker { display: none; }
+summary:focus-visible { outline-offset: -5px; }
+.nom { font-weight: 750; letter-spacing: -0.015em; line-height: 1; }
+.vue { flex: none; width: auto; aspect-ratio: 16 / 10; border-radius: var(--rayon); outline: 1px solid color-mix(in srgb, var(--encre) 22%, transparent); background: color-mix(in srgb, var(--encre) 10%, transparent); object-fit: cover; }
+.vue.tel { aspect-ratio: 585 / 1266; }
+.phrase { font-size: var(--t-phrase); line-height: 1.35; font-weight: 500; }
+.tester { display: inline-block; margin-top: var(--e4); padding: var(--e3) var(--e5); border-radius: var(--rayon); background: var(--encre); color: var(--fond); font-size: 1.125rem; font-weight: 700; line-height: 1.4; text-decoration: none; white-space: nowrap; transition: transform 120ms var(--detente); }
+.tester:hover { transform: translateY(-2px); text-decoration: underline; text-underline-offset: 0.2em; }
+.tester:active { transform: none; }
+.bloc { white-space: nowrap; }
+dt { font-weight: 700; }
+dl { display: grid; gap: var(--e4) var(--e6); font-size: var(--t-petit); line-height: 1.45; }
+
+@media (min-width: 60rem) {
+  body { height: 100dvh; min-height: 660px; display: flex; flex-direction: column; }
+  .mur { flex: 1; min-height: 0; display: flex; }
+  details { flex: none; width: var(--dos); height: 100%; overflow: clip; position: relative; }
+  details[open] { flex: 1; width: auto; }
+  .mini { display: none; }
+
+  /* fermé : un dos de livre, qui se lit de bas en haut comme sur une étagère française */
+  details:not([open]) > summary { height: 100%; width: var(--dos); padding: var(--e4) 0; display: flex; align-items: center; justify-content: space-between; writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; }
+  details:not([open]) .nom { font-size: var(--t-dos); font-stretch: 82%; }
+  details:not([open]) .sujet { font-size: var(--t-petit); font-stretch: 92%; font-weight: 500; }
+  details:not([open]) > summary:hover .nom { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.18em; }
+
+  /* ouvert */
+  details[open] > summary { height: calc(var(--t-nom) * 1.15 + var(--e4)); padding: 0 var(--e6); display: flex; align-items: baseline; gap: var(--e4); cursor: default; white-space: nowrap; }
+  details[open] .nom { font-size: var(--t-nom); font-stretch: 106%; letter-spacing: -0.03em; line-height: 1.15; }
+  details[open] .sujet { font-size: var(--t-phrase); }
+  .fiche { position: absolute; inset: calc(var(--t-nom) * 1.15 + var(--e4)) 0 0; padding: 0 var(--e6) var(--e6); display: flex; flex-direction: column; gap: var(--e5); }
+  .cadre { flex: 1; min-height: 0; position: relative; margin-right: calc(-1 * var(--e6)); }
+  .vues { position: absolute; inset: 0; container-type: size; display: flex; align-items: flex-start; gap: var(--e4); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 1px; }
+  .vues::-webkit-scrollbar { display: none; }
+  .vue { height: min(100cqh - 2px, 58.5cqw); scroll-snap-align: start; cursor: pointer; }
+  .suivante { position: absolute; right: var(--e6); bottom: calc(100% + var(--e4)); padding: var(--e2) var(--e4); border: 0; border-radius: var(--rayon); background: var(--fond); color: var(--encre); font: 700 var(--t-petit)/1.4 var(--police); cursor: pointer; box-shadow: 0 0 0 1px color-mix(in srgb, var(--encre) 35%, transparent); }
+  .suivante:hover { background: var(--encre); color: var(--fond); }
+  .texte { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1.5fr); gap: var(--e6); }
+  dl { grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; }
+}
+
+@media (min-width: 60rem) and (max-width: 74.99rem) { details[open] .sujet { display: none; } details[open] .nom { font-stretch: 88%; } dl { grid-template-columns: 1fr; } .texte { grid-template-columns: minmax(min-content, 1fr) minmax(0, 1fr); } }
+
+@media (max-width: 59.99rem) {
+  .tete { display: block; padding: var(--e5) var(--e4) var(--e4); }
+  .tete p { margin-top: var(--e2); }
+  summary { min-height: 60px; padding: var(--e2) var(--e4); display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: var(--e4); }
+  .nom { font-size: 1.375rem; }
+  .sujet { grid-row: 2; font-size: var(--t-petit); }
+  .mini { grid-area: 1 / 2 / 3 / 3; width: 72px; height: 45px; border-radius: 4px; }
+  details[open] > summary { position: sticky; top: 0; z-index: 1; background: var(--fond); }
+  details[open] .nom { font-size: 1.75rem; }
+  details[open] .mini, .suivante { display: none; }
+  .fiche { padding: var(--e2) var(--e4) var(--e6); display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--e5); }
+  .texte { display: grid; gap: var(--e5); }
+  .cadre { margin-right: calc(-1 * var(--e4)); }
+  .vues { display: grid; grid-auto-flow: column; grid-template-rows: auto auto; justify-content: start; gap: var(--e3); overflow-x: auto; padding: 1px var(--e4) 1px 1px; scrollbar-width: none; }
+  .vue { width: min(78vw, 480px); height: auto; }
+  .vue.tel { width: auto; height: calc(min(78vw, 480px) * 1.25 + var(--e3)); grid-row: span 2; order: -1; }
+}
+
+@media (prefers-reduced-motion: no-preference) and (min-width: 60rem) {
+  .vues { scroll-behavior: smooth; }
+  ::view-transition { pointer-events: none; }
+  ::view-transition-group(*) { animation-duration: 520ms; animation-timing-function: var(--detente); overflow: clip; }
+  ::view-transition-old(*), ::view-transition-new(*) { width: 100%; height: 100%; object-fit: none; object-position: left top; animation-duration: 260ms; }
+}
+@media (prefers-reduced-motion: reduce) { .tester { transition-duration: 0.01ms; } ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; } }
